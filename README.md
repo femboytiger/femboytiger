@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<img src="https://file.garden/aEsJz0VluAeY7u3C/grifftih" width=450px;>
+<img src="https://file.garden/aEsJz0VluAeY7u3C/griffithh" width=450px;>
 </p>
 
 
