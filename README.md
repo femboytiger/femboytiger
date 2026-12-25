@@ -4,7 +4,7 @@
  <img src="https://komarev.com/ghpvc/?username=femboytiger&color=grey&style=plastic&label=cells" />
 </p>
 
-<img align="right" src="https://files.catbox.moe/2wk3fz.jpg" width="500">
+<img align="right" src="https://files.catbox.moe/2wk3fz.jpg" width="480">
  <br>
  Kill everyone now! Condone first-degree murder!<br>
  Advocate cannibalism! Eat shit!<br>
