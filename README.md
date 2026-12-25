@@ -16,7 +16,7 @@
 <br>
 
 <div align="left">
-<img src="https://files.catbox.moe/wm5wop.png" width="210" align="left" hspace="12">
+<img src="https://files.catbox.moe/wm5wop.png" width="160" align="left" hspace="12">
 
 <br>
 <br>
