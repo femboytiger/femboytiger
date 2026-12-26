@@ -45,7 +45,7 @@ my whole life revolves around video games, i have played almost every genre ther
 
 </p>
   </details>
-  if youre interested (wich i doubt) here is the list of games i have finished:<br>
+  if youre interested (wich i doubt) here is the list of games i have played:<br>
     <details>
     <summary><b>games list</b></summary>
   
