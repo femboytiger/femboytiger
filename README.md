@@ -35,7 +35,25 @@ int im on satans nice list<br>
 ㅤㅤㅤㅤ
 <div align="center">
 <img src="https://files.catbox.moe/ybwylr.png" width="400"><img src="https://files.catbox.moe/t88v1k.png"width="150"><img src="https://files.catbox.moe/inzwxr.png"width="180">
+  <details>
+    <summary><b>more about me</b></summary>
+  
+hi i go by only one name and that is tiger, nicknames are very welcome<br>
+im very extroverted and friendly so you can interact anytime<br>
+(tho i rarely ever get online)<br>
+my whole life revolves around video games, i have played almost every genre there is<br>
 
+</p>
+  </details>
+  if youre interested (wich i doubt) here is the list of games i have finished:<br>
+    <details>
+    <summary><b>games list</b></summary>
+  
+but a part
+Resident evil 9, Resident evil 2 remake, resident evil 1, resident evil 0, resident evil 5, resident evil 4 (both og and remake), resident evil 6, resident evil 7, resident evil 8, alan wake 1, alan wake 2, control, alan wake american nightmare, outlast 1, outlast 2, ghost of tsushima, rdr1, rdr2, metal gear solid 1, metal gear solid 2, metal gear solid 3, metal gear solid 5, metal gear solid 4, metal gear rising revengance, uncharted 4, death stranding, gta5, gta4, gta6 (currently playing it) gta san andreas, silent hill 2 (both og and remake), silent hill 3, silent hill 4, elden ring, bully, zelda breath of the wild, zelda ocarina of time, yakuza 0, yakuza like a dragon, yakuza kiwami, devil may cry 3, devil may cry 4, devil may cry 5, postal 2, life is strange, portal 1, portal 2, cyberpunk, persona 4, the evil within, spiderman, batman akrham city, tomb raider, far cry 3, fallout: new vegas, team fortress 2, stardew valley, the witcher 3, finaly fantasy x/x-2/7 rebirth/7 remake/xvi, assasins creed 3, plague tale 1, plague tale 2, detroit becomes human, cookie run kingdome, the last of us 1, the last of us 2, god of war 2016, Shadow of the Colossus, skyrim, lolipop chainsaw, vampire the masquerade, the sims 4, cod mw2, doom. 
+thats all i can remember for now</br>
+</p>
+  </details>
 ㅤㅤ&nbsp;&nbsp;&nbsp;ㅤ<p align="center">
   <a href="https://rentry.co/lostambition">rentry</a>
 &nbsp;&nbsp;&nbsp;
