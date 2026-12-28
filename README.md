@@ -22,10 +22,11 @@
 <br>
 i like games<br>
 <br>
-im 15 and a guy<br>
+im 15 and go by he him<br>
 <br>
-int im on satans nice list<br>
+i am a HUGE metal gear solid fan
 </div>
+
 
 <br clear="left">
 ㅤㅤ
